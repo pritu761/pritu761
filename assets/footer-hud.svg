@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="124" viewBox="0 0 900 124" fill="none" role="img" aria-label="Animated Obsidian Terminal Footer">
+  <title>EOF // Signal Locked — @pritu761</title>
+  <defs>
+    <linearGradient id="ft-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#05070e"/>
+      <stop offset="100%" stop-color="#0c1022"/>
+    </linearGradient>
+    <linearGradient id="ft-beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="ft-glow" x="-30%" y="-80%" width="160%" height="260%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="ft-clip">
+      <rect x="2" y="2" width="896" height="120" rx="14"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#ft-clip)">
+    <rect width="900" height="124" fill="url(#ft-bg)"/>
+    <line x1="450" y1="22" x2="-100" y2="124" stroke="#1e2942" stroke-width="0.7" opacity="0.45"/><line x1="450" y1="22" x2="0" y2="124" stroke="#1e2942" stroke-width="0.7" opacity="0.45"/><line x1="450" y1="22" x2="100" y2="124" stroke="#1e2942" stroke-width="0.7" opacity="0.45"/><line x1="450" y1="22" x2="200" y2="124" stroke="#1e2942" stroke-width="0.7" opacity="0.45"/><line x1="450" y1="22" x2="300" y2="124" stroke="#1e2942" stroke-width="0.7" opacity="0.45"/><line x1="450" y1="22" x2="400" y2="124" stroke="#1e2942" stroke-width="0.7" opacity="0.45"/><line x1="450" y1="22" x2="500" y2="124" stroke="#1e2942" stroke-width="0.7" opacity="0.45"/><line x1="450" y1="22" x2="600" y2="124" stroke="#1e2942" stroke-width="0.7" opacity="0.45"/><line x1="450" y1="22" x2="700" y2="124" stroke="#1e2942" stroke-width="0.7" opacity="0.45"/><line x1="450" y1="22" x2="800" y2="124" stroke="#1e2942" stroke-width="0.7" opacity="0.45"/><line x1="450" y1="22" x2="900" y2="124" stroke="#1e2942" stroke-width="0.7" opacity="0.45"/><line x1="450" y1="22" x2="1000" y2="124" stroke="#1e2942" stroke-width="0.7" opacity="0.45"/><line x1="0" y1="58" x2="900" y2="58" stroke="#1e2942" stroke-width="0.7" opacity="0.4"/><line x1="0" y1="76" x2="900" y2="76" stroke="#1e2942" stroke-width="0.7" opacity="0.4"/><line x1="0" y1="96" x2="900" y2="96" stroke="#1e2942" stroke-width="0.7" opacity="0.4"/><line x1="0" y1="114" x2="900" y2="114" stroke="#1e2942" stroke-width="0.7" opacity="0.4"/>
+    <circle cx="72" cy="92" r="2.3" fill="#22d3ee" opacity="0.5" filter="url(#ft-glow)"><animate attributeName="cy" values="92;24" dur="5.2s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.95;0" dur="5.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="164" cy="102" r="1.9" fill="#8b5cf6" opacity="0.5" filter="url(#ft-glow)"><animate attributeName="cy" values="102;34" dur="6.1s" begin="0.7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.95;0" dur="6.1s" begin="0.7s" repeatCount="indefinite"/></circle><circle cx="258" cy="96" r="2.2" fill="#34d399" opacity="0.5" filter="url(#ft-glow)"><animate attributeName="cy" values="96;28" dur="5.8s" begin="1.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.95;0" dur="5.8s" begin="1.4s" repeatCount="indefinite"/></circle><circle cx="366" cy="104" r="1.8" fill="#22d3ee" opacity="0.5" filter="url(#ft-glow)"><animate attributeName="cy" values="104;36" dur="6.6s" begin="0.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.95;0" dur="6.6s" begin="0.3s" repeatCount="indefinite"/></circle><circle cx="540" cy="100" r="2.2" fill="#8b5cf6" opacity="0.5" filter="url(#ft-glow)"><animate attributeName="cy" values="100;32" dur="5.5s" begin="1.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.95;0" dur="5.5s" begin="1.1s" repeatCount="indefinite"/></circle><circle cx="652" cy="94" r="2.5" fill="#22d3ee" opacity="0.5" filter="url(#ft-glow)"><animate attributeName="cy" values="94;26" dur="6.2s" begin="0.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.95;0" dur="6.2s" begin="0.5s" repeatCount="indefinite"/></circle><circle cx="742" cy="106" r="2.0" fill="#fbbf24" opacity="0.5" filter="url(#ft-glow)"><animate attributeName="cy" values="106;38" dur="5.9s" begin="1.9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.95;0" dur="5.9s" begin="1.9s" repeatCount="indefinite"/></circle><circle cx="824" cy="90" r="2.3" fill="#34d399" opacity="0.5" filter="url(#ft-glow)"><animate attributeName="cy" values="90;22" dur="5.4s" begin="0.9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.95;0" dur="5.4s" begin="0.9s" repeatCount="indefinite"/></circle>
+
+    <!-- Top glowing scanner sweep -->
+    <rect x="-240" y="1" width="240" height="2.4" fill="url(#ft-beam)" filter="url(#ft-glow)">
+      <animate attributeName="x" values="-240;900" dur="5.2s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Center quote & signoff -->
+    <text x="450" y="48" text-anchor="middle" font-family="'Inter','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="600" fill="#e2e8f0" letter-spacing="0.2">“Code with passion, debug with patience.”</text>
+    <text x="450" y="70" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code','Fira Code','SFMono-Regular',ui-monospace,Menlo,Consolas,monospace" font-size="10.2" fill="#94a3b8" letter-spacing="1.2">PRITAM KUMAR NATH  ·  <tspan fill="#22d3ee">@PRITU761</tspan>  ·  <tspan fill="#a78bfa">ALWAYS BUILDING</tspan></text>
+
+    <!-- Bottom EOF pill -->
+    <rect x="304" y="86" width="292" height="24" rx="12" fill="#070c17" stroke="#1e2942" stroke-width="1"/>
+    <circle cx="323" cy="98" r="3" fill="#34d399" filter="url(#ft-glow)">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="456" y="101.5" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code','Fira Code','SFMono-Regular',ui-monospace,Menlo,Consolas,monospace" font-size="9" font-weight="600" fill="#94a3b8" letter-spacing="1.2">EOF // SIGNAL LOCKED · THANKS</text>
+
+    <rect x="1.5" y="1.5" width="897" height="121" rx="14" stroke="#1e2942" stroke-width="1.2"/>
+    <g stroke="#8b5cf6" stroke-width="1.4" fill="none" stroke-linecap="square" opacity="0.65"><path d="M 10 20 L 10 10 L 20 10"/><path d="M 880 10 L 890 10 L 890 20"/><path d="M 10 104 L 10 114 L 20 114"/><path d="M 880 114 L 890 114 L 890 104"/></g>
+  </g>
+</svg>

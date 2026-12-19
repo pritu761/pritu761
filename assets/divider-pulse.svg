@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="28" viewBox="0 0 900 28" fill="none" role="img" aria-label="Animated Signal Pulse Divider">
+  <defs>
+    <linearGradient id="div-base" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e2942" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#1e2942"/>
+      <stop offset="50%" stop-color="#334155"/>
+      <stop offset="80%" stop-color="#1e2942"/>
+      <stop offset="100%" stop-color="#1e2942" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="div-l" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="div-r" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="div-glow" x="-40%" y="-200%" width="180%" height="500%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <line x1="20" y1="14" x2="880" y2="14" stroke="url(#div-base)" stroke-width="1"/>
+  <!-- Outward pulsing beams -->
+  <rect x="444" y="12.8" width="0" height="2.4" rx="1.2" fill="url(#div-l)" filter="url(#div-glow)">
+    <animate attributeName="x" values="444;160;20" dur="3.6s" repeatCount="indefinite"/>
+    <animate attributeName="width" values="0;110;0" dur="3.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;0" dur="3.6s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="456" y="12.8" width="0" height="2.4" rx="1.2" fill="url(#div-r)" filter="url(#div-glow)">
+    <animate attributeName="x" values="456;630;880" dur="3.6s" repeatCount="indefinite"/>
+    <animate attributeName="width" values="0;110;0" dur="3.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;0" dur="3.6s" repeatCount="indefinite"/>
+  </rect>
+  <!-- Center diamond reticle -->
+  <polygon points="450,6 458,14 450,22 442,14" fill="#0a0f1d" stroke="#22d3ee" stroke-width="1.4" filter="url(#div-glow)"/>
+  <circle cx="450" cy="14" r="2.2" fill="#c4b5fd">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="424" cy="14" r="1.5" fill="#22d3ee" opacity="0.5"/>
+  <circle cx="476" cy="14" r="1.5" fill="#8b5cf6" opacity="0.5"/>
+</svg>

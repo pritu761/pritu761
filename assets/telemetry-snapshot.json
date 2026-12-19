@@ -1,0 +1,155 @@
+{
+  "username": "pritu761",
+  "name": "Pritam Kumar Nath",
+  "bio": "Nothing So Serious !!!!",
+  "public_repos": 21,
+  "own_repos": 19,
+  "followers": 4,
+  "following": 3,
+  "total_stars": 2,
+  "since": "JUL 2024",
+  "total_contribs": 529,
+  "active_days": 127,
+  "window_days": 371,
+  "longest_streak": 10,
+  "current_streak": 1,
+  "peak_count": 27,
+  "peak_date": "2026-12-10",
+  "peak_label": "Dec 10",
+  "monthly": [
+    {
+      "ym": "2026-01",
+      "label": "Jan",
+      "count": 35
+    },
+    {
+      "ym": "2026-02",
+      "label": "Feb",
+      "count": 33
+    },
+    {
+      "ym": "2026-03",
+      "label": "Mar",
+      "count": 7
+    },
+    {
+      "ym": "2026-04",
+      "label": "Apr",
+      "count": 9
+    },
+    {
+      "ym": "2026-05",
+      "label": "May",
+      "count": 53
+    },
+    {
+      "ym": "2026-06",
+      "label": "Jun",
+      "count": 19
+    },
+    {
+      "ym": "2026-07",
+      "label": "Jul",
+      "count": 26
+    },
+    {
+      "ym": "2026-08",
+      "label": "Aug",
+      "count": 77
+    },
+    {
+      "ym": "2026-09",
+      "label": "Sep",
+      "count": 53
+    },
+    {
+      "ym": "2026-10",
+      "label": "Oct",
+      "count": 69
+    },
+    {
+      "ym": "2026-11",
+      "label": "Nov",
+      "count": 85
+    },
+    {
+      "ym": "2026-12",
+      "label": "Dec",
+      "count": 60
+    }
+  ],
+  "weekday": [
+    49,
+    71,
+    77,
+    80,
+    82,
+    86,
+    84
+  ],
+  "languages": [
+    [
+      "TypeScript",
+      8
+    ],
+    [
+      "JavaScript",
+      3
+    ],
+    [
+      "C++",
+      2
+    ],
+    [
+      "Python",
+      2
+    ],
+    [
+      "C",
+      1
+    ],
+    [
+      "Prolog",
+      1
+    ]
+  ],
+  "featured_meta": {
+    "LeetCode": {
+      "stars": 0,
+      "language": "C++",
+      "pushed": "2026-12-06",
+      "homepage": ""
+    },
+    "proj_sih": {
+      "stars": 0,
+      "language": "TypeScript",
+      "pushed": "2026-11-16",
+      "homepage": "https://projsih-omega.vercel.app"
+    },
+    "aicte-security-deposit-portal": {
+      "stars": 0,
+      "language": "TypeScript",
+      "pushed": "2026-11-01",
+      "homepage": "https://aicte-security-deposit-portal-tau.vercel.app"
+    },
+    "LMS_SIH": {
+      "stars": 2,
+      "language": "TypeScript",
+      "pushed": "2026-10-03",
+      "homepage": "https://lms-sih.vercel.app"
+    },
+    "Cartographer": {
+      "stars": 0,
+      "language": "TypeScript",
+      "pushed": "2026-10-02",
+      "homepage": ""
+    },
+    "Alumni": {
+      "stars": 0,
+      "language": "TypeScript",
+      "pushed": "2026-08-20",
+      "homepage": "https://alumni-alpha-lilac.vercel.app"
+    }
+  },
+  "updated_at": "2026-12-19"
+}

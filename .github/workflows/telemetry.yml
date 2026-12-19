@@ -1,0 +1,49 @@
+name: Refresh Profile Telemetry SVGs
+
+permissions:
+  contents: write
+
+on:
+  schedule:
+    - cron: "30 1 * * *" # daily at 01:30 UTC
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate_svgs.py"
+      - ".github/workflows/telemetry.yml"
+
+concurrency:
+  group: telemetry-svg-refresh
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate animated telemetry SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/generate_svgs.py
+
+      - name: Commit updated SVGs if changed
+        run: |
+          if [ -z "$(git status --porcelain assets/)" ]; then
+            echo "No telemetry changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/
+          git commit -m "chore(telemetry): refresh live profile SVGs"
+          git push

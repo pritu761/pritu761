@@ -8,11 +8,11 @@
   "following": 3,
   "total_stars": 2,
   "since": "JUL 2024",
-  "total_contribs": 529,
-  "active_days": 127,
-  "window_days": 371,
+  "total_contribs": 530,
+  "active_days": 128,
+  "window_days": 365,
   "longest_streak": 10,
-  "current_streak": 1,
+  "current_streak": 2,
   "peak_count": 27,
   "peak_date": "2026-12-10",
   "peak_label": "Dec 10",
@@ -75,7 +75,7 @@
     {
       "ym": "2026-12",
       "label": "Dec",
-      "count": 60
+      "count": 61
     }
   ],
   "weekday": [
@@ -85,7 +85,7 @@
     80,
     82,
     86,
-    84
+    85
   ],
   "languages": [
     [
@@ -151,5 +151,5 @@
       "homepage": "https://alumni-alpha-lilac.vercel.app"
     }
   },
-  "updated_at": "2026-12-19"
+  "updated_at": "2026-12-20"
 }

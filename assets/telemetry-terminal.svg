@@ -116,7 +116,7 @@
     </circle>
 
     <!-- Footer sync note -->
-    <text x="673" y="309" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code','Fira Code','SFMono-Regular',ui-monospace,Menlo,Consolas,monospace" font-size="7.8" fill="#64748b" letter-spacing="0.5">SYNCED 2026-12-20 · PUBLIC REPOS: 21 · STARS: 2 · FOLLOWERS: 4</text>
+    <text x="673" y="309" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code','Fira Code','SFMono-Regular',ui-monospace,Menlo,Consolas,monospace" font-size="7.8" fill="#64748b" letter-spacing="0.5">SYNCED 2026-12-21 · PUBLIC REPOS: 21 · STARS: 2 · FOLLOWERS: 4</text>
     <g stroke="#8b5cf6" stroke-width="1.2" fill="none" stroke-linecap="square" opacity="0.45"><path d="M 462 26 L 462 16 L 472 16"/><path d="M 874 16 L 884 16 L 884 26"/><path d="M 462 306 L 462 316 L 472 316"/><path d="M 874 316 L 884 316 L 884 306"/></g>
   </g>
 </svg>

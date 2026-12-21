@@ -10,7 +10,7 @@
   "since": "JUL 2024",
   "total_contribs": 530,
   "active_days": 128,
-  "window_days": 365,
+  "window_days": 366,
   "longest_streak": 10,
   "current_streak": 2,
   "peak_count": 27,
@@ -151,5 +151,5 @@
       "homepage": "https://alumni-alpha-lilac.vercel.app"
     }
   },
-  "updated_at": "2026-12-20"
+  "updated_at": "2026-12-21"
 }

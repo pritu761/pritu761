@@ -8,11 +8,11 @@
   "following": 3,
   "total_stars": 2,
   "since": "JUL 2024",
-  "total_contribs": 530,
-  "active_days": 128,
-  "window_days": 366,
+  "total_contribs": 538,
+  "active_days": 130,
+  "window_days": 367,
   "longest_streak": 10,
-  "current_streak": 2,
+  "current_streak": 4,
   "peak_count": 27,
   "peak_date": "2026-12-10",
   "peak_label": "Dec 10",
@@ -75,12 +75,12 @@
     {
       "ym": "2026-12",
       "label": "Dec",
-      "count": 61
+      "count": 69
     }
   ],
   "weekday": [
-    49,
-    71,
+    50,
+    78,
     77,
     80,
     82,
@@ -114,6 +114,12 @@
     ]
   ],
   "featured_meta": {
+    "Alumni": {
+      "stars": 0,
+      "language": "TypeScript",
+      "pushed": "2026-12-22",
+      "homepage": "https://alumni-alpha-lilac.vercel.app"
+    },
     "LeetCode": {
       "stars": 0,
       "language": "C++",
@@ -143,13 +149,7 @@
       "language": "TypeScript",
       "pushed": "2026-10-02",
       "homepage": ""
-    },
-    "Alumni": {
-      "stars": 0,
-      "language": "TypeScript",
-      "pushed": "2026-08-20",
-      "homepage": "https://alumni-alpha-lilac.vercel.app"
     }
   },
-  "updated_at": "2026-12-21"
+  "updated_at": "2026-12-22"
 }

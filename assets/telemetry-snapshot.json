@@ -10,9 +10,9 @@
   "since": "JUL 2024",
   "total_contribs": 538,
   "active_days": 130,
-  "window_days": 368,
+  "window_days": 369,
   "longest_streak": 10,
-  "current_streak": 4,
+  "current_streak": 0,
   "peak_count": 27,
   "peak_date": "2026-12-10",
   "peak_label": "Dec 10",
@@ -151,5 +151,5 @@
       "homepage": ""
     }
   },
-  "updated_at": "2026-12-23"
+  "updated_at": "2026-12-24"
 }

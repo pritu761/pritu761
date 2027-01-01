@@ -8,20 +8,15 @@
   "following": 3,
   "total_stars": 2,
   "since": "JUL 2024",
-  "total_contribs": 540,
+  "total_contribs": 544,
   "active_days": 132,
-  "window_days": 369,
+  "window_days": 370,
   "longest_streak": 10,
   "current_streak": 1,
   "peak_count": 27,
   "peak_date": "2026-12-10",
   "peak_label": "Dec 10",
   "monthly": [
-    {
-      "ym": "2026-01",
-      "label": "Jan",
-      "count": 35
-    },
     {
       "ym": "2026-02",
       "label": "Feb",
@@ -75,14 +70,19 @@
     {
       "ym": "2026-12",
       "label": "Dec",
-      "count": 74
+      "count": 78
+    },
+    {
+      "ym": "2027-01",
+      "label": "Jan",
+      "count": 0
     }
   ],
   "weekday": [
     50,
     80,
     77,
-    82,
+    86,
     79,
     86,
     86
@@ -151,5 +151,5 @@
       "homepage": ""
     }
   },
-  "updated_at": "2026-12-31"
+  "updated_at": "2027-01-01"
 }
